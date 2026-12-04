@@ -124,7 +124,7 @@ O currículo completo, com estudos de caso, está em [jeffersonlima.net.br](http
 
 ## Experiência
 
-**Premix Nutrição Animal** — Analista de Processos · agosto de 2026 – atual  
+**Premix Nutrição Animal** — Analista de Processos - Process Owner & DevOps · agosto de 2026 – atual  
 Mapeamento de processos (As-Is / To-Be), implantação e sustentação do **TOTVS Fluig** integrado ao **Protheus**, POPs e aplicações de apoio em Java, Python, Node.js, NestJS, React e Angular.
 
 **Quatro Pontos Gráfica** — Analista Administrativo · fevereiro de 2026 – julho de 2026 · Ribeirão Preto  
